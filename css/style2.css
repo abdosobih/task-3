@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    background-color: #ffe4e1;
+}
+.big1{
+    background-color: #ffe4e1;
+    color: #eba365;
+    width: 400px;
+    height: 550px;
+    border-radius: 20px;
+    margin: auto;
+    text-align: center;
+    box-shadow: -10px -10px 10px  #eba365 ,  10px 10px 10px wheat;
+}
+.h2{
+    font-size: xx-large;
+    font-family:"Papyrus";
+}
+.icon{
+    font-size: xx-large;
+}
